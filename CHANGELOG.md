@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.744.1](https://github.com/windmill-labs/windmill/compare/v1.744.0...v1.744.1) (2026-07-01)
+
+
+### Bug Fixes
+
+* **folders:** allow dots and at-signs in folder owner validation ([#9856](https://github.com/windmill-labs/windmill/issues/9856)) ([383c705](https://github.com/windmill-labs/windmill/commit/383c70523bf81c5c07784a4379ef6b1c93ff86e5))
+
 ## [1.744.0](https://github.com/windmill-labs/windmill/compare/v1.743.0...v1.744.0) (2026-07-01)
 
 
